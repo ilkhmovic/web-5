@@ -1,78 +1,70 @@
-// function PowerA234(a,b,c){
-//     if (a !== undefined && b !== undefined && c !== undefined) {
-//         return [a**2,a**3,a**4,b**2,b**3,b**4,c**2,c**3,c**4];
-//     }else if (a !== undefined && b !== undefined) {
-//         return [a**2,a**3,a**4,b**2,b**3,b**4];
-//     }else{
-//         return [a**2,a**3,a**4];
-//     }  
+// class Book{
+//     constructor(title,authorName,pages){
+//         this.title = title;
+//         this.authorName = authorName;
+//         this.pages = pages;
+//     }
 // }
 
-// console.log(PowerA234(2,3,5)); 
+// const book = new Book("Otamdan qolgan dalalar","Tog'ay Murod",240);
+
+// console.log("Kitob nomi:",book.title);
+// console.log("Kitob muallifi:",book["authorName"])
+// console.log("Kitob hajmi:",book.pages)
+//2
+// class Student{
+//     constructor(name,grade){
+//         this.name = name;
+//         this.grade = grade;
+        
+//     }
+// }
+
+// const student = new Student("Sardor",5)
+
+// let keyName = "grade"
+
+// console.log("O'quvchining ismi:",student.name)
+// console.log(student[keyName])
 //3
-// function mean(a,b,c,d){
-//     if (a !== undefined && b !== undefined && c !== undefined && d !== undefined) {
-//         let l = {
-//             "O'rta arifmetiklar": [a+b/2,a+c/2,a+d/2],
-//             "O'rta geometriklar": [Math.sqrt(a*b),Math.sqrt(a*c),Math.sqrt(a*d)]
-//         }
-//         return l;
-//     }else if (a !== undefined && b !== undefined && c !== undefined) {
-//         let l = {
-//             "O'rta arifmetiklar": [a+b/2,a+c/2],
-//             "O'rta geometriklar": [Math.sqrt(a*b),Math.sqrt(a*c)]
-//         }
-//         return l;
-//     }
-//     else if (a !== undefined && b !== undefined) {
-//         let l = {
-//             "O'rta arifmetiklar": [a+b/2],
-//             "O'rta geometriklar": [Math.sqrt(a*b)]}
-//         return l;
-//     }
-//     else{
-//         return "Eng kamida ikkita son kiriting";
+// class User {
+//     constructor(name, status) {
+//         this.name = name;
+//         this.status = status;
 //     }
 // }
 
-// console.log(mean(2,4,6,8));
+// const user = new User("Anvar", "active");
+
+// user.age = 22;            
+// user.status = "inactive"; 
+
+// console.log(user); 
 //4
-// function triangle(a){
-//     let c = {
-//         "Perimetr": 3*a,
-//         "Yuzasi": (Math.sqrt(3)/4)*a**2
+// class Product {
+//     constructor(id, name, discount, price) {
+//         this.id = id;
+//         this.name = name;
+//         this.discount = discount;
+//         this.price = price;
 //     }
-//     return c;
 // }
 
-// console.log(triangle(4));
+// const product = new Product(101, "Monitor", 10, 200);
+
+// delete product.discount;
+
+// console.log(product); 
+
 //5
-// function RectPS(x1,x2,y1,y2){
-//     let perimeter = 2*(Math.abs(x2-x1) + Math.abs(y2-y1));
-//     let area = Math.abs(x2-x1) * Math.abs(y2-y1);
-//     let javob = {
-//         "Perimetr": perimeter,
-//         "Yuzasi": area
+// class Laptop {
+//     constructor(brand) {
+//         this.brand = brand;
 //     }
-//     return javob;
 // }
 
-// console.log(RectPS(1,4,2,5));
-//6
-function DigitCountSum(a){
-    let matn = String(a);
-    let count = matn.length;
-    let sum = 0;
-    for (let i = 0; i < matn.length; i++) {
-        sum += parseInt(matn[i]);
-    }
-    let javob = {
-        "Raqamlar soni": count,
-        "Raqamlar yig'indisi": sum
-    }
-    return javob;
-}
-console.log(DigitCountSum(1234567890));
+// const laptop = new Laptop("HP");
 
 
-
+// laptop.brand = "Dell";
+// console.log(laptop.brand); 
